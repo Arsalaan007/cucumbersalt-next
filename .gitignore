@@ -1,0 +1,7 @@
+node_modules
+.next
+out
+.DS_Store
+*.log
+public/videos/720p/
+public/videos/480p/

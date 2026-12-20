@@ -1,0 +1,47 @@
+[
+ {
+  "src": "images/homepage/sg-ark-aditya.jpg",
+  "cat": "Commercial",
+  "title": "SG × Ark — AW24 Collection"
+ },
+ {
+  "src": "images/homepage/louis-vuitton.jpg",
+  "cat": "Fashion",
+  "title": "Louis Vuitton — Women's RTW"
+ },
+ {
+  "src": "images/homepage/superbottoms.png",
+  "cat": "Commercial",
+  "title": "SuperBottoms — DryFeel Langot"
+ },
+ {
+  "src": "images/homepage/gshock-gsteel.png",
+  "cat": "Commercial",
+  "title": "G-Shock — G-Steel"
+ },
+ {
+  "src": "images/homepage/adidas-ozweego.png",
+  "cat": "Commercial",
+  "title": "Adidas — Ozweego"
+ },
+ {
+  "src": "images/homepage/olay-collagen.png",
+  "cat": "Beauty",
+  "title": "Olay — Collagen Peptide 24"
+ },
+ {
+  "src": "images/homepage/engage-deo.png",
+  "cat": "Commercial",
+  "title": "Engage — Intense Deo"
+ },
+ {
+  "src": "images/homepage/numi-paris.jpg",
+  "cat": "Beauty",
+  "title": "Numi Paris — Athiya Shetty × KL Rahul"
+ },
+ {
+  "src": "images/homepage/nestle-barone.jpg",
+  "cat": "Commercial",
+  "title": "Nestlé Bar One — Dare to Bite"
+ }
+]
