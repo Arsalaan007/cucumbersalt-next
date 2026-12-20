@@ -1,0 +1,7 @@
+:HL["/cucumbersalt-next/_next/static/chunks/1xwp42vx5xe9g.css","style"]
+:HL["/cucumbersalt-next/_next/static/media/inter_latin_wght_normal-s.p.420__ss3dhcn3.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/cucumbersalt-next/_next/static/media/syne_latin_700_normal-s.p.3freez3vq9o1k.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/cucumbersalt-next/_next/static/media/syne_latin_800_normal-s.p.1omd3wkpkvxvd.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"connect","h":96,"c":"$Q2"}]]
+0:{"b":"WOhSxfXWnlBc1O4N7wP8_","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
