@@ -1,4 +1,5 @@
 'use client';
+import { BP } from '@/lib/bp';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useEffect, useState } from 'react';
@@ -27,7 +28,7 @@ export default function Nav() {
     <>
       <nav className="nav" aria-label="Main">
         <Link href="/" className="nav-logo" aria-label="CucumberSalt — home">
-          <img src="/brand/logo.webp" alt="CucumberSalt" width="240" height="103" className="nav-logo-icon" />
+          <img src={`${BP}/brand/logo.webp`} alt="CucumberSalt" width="240" height="103" className="nav-logo-icon" />
         </Link>
         <div className="nav-links">
           {links.map((l) => (

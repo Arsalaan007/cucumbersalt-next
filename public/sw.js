@@ -40,7 +40,7 @@ self.addEventListener('fetch', (e) => {
   const url = new URL(req.url);
   if (url.origin !== location.origin) return;
   const p = url.pathname;
-  if (p.startsWith('/_next/static/')) return e.respondWith(cacheFirst(req));
+  if (p.includes('/_next/static/')) return e.respondWith(cacheFirst(req));
   if (req.mode === 'navigate') return e.respondWith(networkFirst(req));
   if (p.startsWith('/videos/') && !p.startsWith('/videos/poster/')) return; // big video files: browser HTTP cache only
   if (STATIC_EXT.test(p)) return e.respondWith(staleWhileRevalidate(req));

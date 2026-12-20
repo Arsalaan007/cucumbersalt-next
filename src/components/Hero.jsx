@@ -3,7 +3,8 @@ import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { srcSet, blurBg } from '@/lib/img';
 
-const base = '/home';
+import { BP } from '@/lib/bp';
+const base = `${BP}/home`;
 export default function Hero({ poster }) {
   const vref = useRef(null);
   const [playing, setPlaying] = useState(false);
@@ -23,7 +24,7 @@ export default function Hero({ poster }) {
       if (cancelled || started) return;
       started = true;
       const small = window.innerWidth <= 900 || (c && c.effectiveType === '3g');
-      v.src = small ? '/videos/hero-480.mp4' : '/videos/hero-720.mp4';
+      v.src = `${BP}/videos/${small ? 'hero-480' : 'hero-720'}.mp4`;
       v.play().catch(() => {});
       io = new IntersectionObserver(([e]) => { e.isIntersecting ? v.play().catch(() => {}) : v.pause(); }, { threshold: 0.05 });
       io.observe(v);

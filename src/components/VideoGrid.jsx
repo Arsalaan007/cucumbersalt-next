@@ -1,5 +1,6 @@
 'use client';
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { BP } from '@/lib/bp';
 import { registerPreview, setPreviewsPaused } from '@/lib/previewManager';
 
 function VideoCard({ film, canPreview, onOpen }) {
@@ -12,7 +13,7 @@ function VideoCard({ film, canPreview, onOpen }) {
     const v = vid.current;
     return registerPreview(card.current, {
       play() {
-        if (!v.src) v.src = `/videos/preview/${film.id}.mp4`;
+        if (!v.src) v.src = `${BP}/videos/preview/${film.id}.mp4`;
         if (v.paused) v.play().catch(() => {});
       },
       stop() { if (!v.paused) v.pause(); },
@@ -22,7 +23,7 @@ function VideoCard({ film, canPreview, onOpen }) {
   return (
     <button ref={card} className="vid-card" onClick={() => onOpen(film)} aria-label={`Play ${film.title}`}>
       <span className="vid-card-thumb" style={{ display: 'block' }}>
-        <img className="vid-poster" src={`/videos/poster/${film.id}.webp`} width="800" height={Math.round((800 * film.h) / film.w)} alt="" loading="lazy" decoding="async" />
+        <img className="vid-poster" src={`${BP}/videos/poster/${film.id}.webp`} width="800" height={Math.round((800 * film.h) / film.w)} alt="" loading="lazy" decoding="async" />
         {canPreview && <video ref={vid} className={`vid-preview${on ? ' on' : ''}`} muted loop playsInline preload="none" aria-hidden="true" tabIndex={-1} onPlaying={() => setOn(true)} />}
         <span className="vid-card-overlay" />
         <span className="vid-play-badge">
@@ -48,7 +49,7 @@ function VideoModal({ film, quality, onClose }) {
   return (
     <div className="vid-modal" role="dialog" aria-modal="true" aria-label={film.title} onClick={(e) => e.target === e.currentTarget && onClose()}>
       <button className="vid-close" onClick={onClose} aria-label="Close" autoFocus>✕</button>
-      <video key={quality} src={`/videos/${quality}p/${film.id}.mp4`} poster={`/videos/poster/${film.id}.webp`} controls autoPlay playsInline preload="auto" />
+      <video key={quality} src={`${BP}/videos/${quality}p/${film.id}.mp4`} poster={`${BP}/videos/poster/${film.id}.webp`} controls autoPlay playsInline preload="auto" />
     </div>
   );
 }

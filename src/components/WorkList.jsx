@@ -3,7 +3,8 @@ import { useState } from 'react';
 import Lightbox from './Lightbox';
 import { srcSet, pick, blurBg } from '@/lib/img';
 
-const base = '/home';
+import { BP } from '@/lib/bp';
+const base = `${BP}/home`;
 export default function WorkList({ items }) {
   const [open, setOpen] = useState(null);
   return (

@@ -3,7 +3,8 @@ import { useState } from 'react';
 import Lightbox from './Lightbox';
 import { srcSet, pick, blurBg } from '@/lib/img';
 
-const base = '/print';
+import { BP } from '@/lib/bp';
+const base = `${BP}/print`;
 export default function PrintGallery({ items }) {
   const [open, setOpen] = useState(null);
   return (

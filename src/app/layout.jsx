@@ -31,7 +31,7 @@ export const metadata = {
     siteName: site.name,
     title: 'CucumberSalt — Production House',
     description: site.description,
-    images: [{ url: '/home/hero-poster-1280.webp', width: 1280, height: 676 }],
+    images: [{ url: `${process.env.NEXT_PUBLIC_BASE_PATH || ''}/home/hero-poster-1280.webp`, width: 1280, height: 676 }],
   },
   twitter: { card: 'summary_large_image' },
 };
